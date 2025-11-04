@@ -2,15 +2,44 @@
 
 A new Flutter project.
 
-## Getting Started
+## Cara Kerja Aplikasi
 
-This project is a starting point for a Flutter application.
+Aplikasi ini adalah aplikasi mobile yang dibangun menggunakan Flutter dan framework GetX. Aplikasi ini memiliki beberapa halaman, yaitu:
 
-A few resources to get you started if this is your first Flutter project:
+*   **Login:** Halaman awal aplikasi. Pengguna dapat masuk ke aplikasi dengan memasukkan username dan password.
+*   **Register:** Halaman untuk mendaftar akun baru.
+*   **Home:** Halaman utama setelah pengguna berhasil login.
+*   **Profile:** Halaman untuk melihat profil pengguna.
+*   **Settings:** Halaman untuk mengatur pengaturan aplikasi.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Arsitektur
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Aplikasi ini menggunakan arsitektur Model-View-Controller (MVC) yang difasilitasi oleh package `get`. Setiap fitur aplikasi dipisahkan menjadi beberapa file:
+
+*   **View:** File yang bertanggung jawab untuk menampilkan antarmuka pengguna (UI).
+*   **Controller:** File yang berisi logika bisnis dan state management untuk view terkait.
+*   **Binding:** File yang bertanggung jawab untuk membuat dan menginisialisasi controller.
+
+### Alur Kerja
+
+1.  Pengguna membuka aplikasi dan akan diarahkan ke halaman **Login**.
+2.  Jika pengguna belum memiliki akun, mereka dapat menekan tombol "Belum punya akun? Daftar" untuk diarahkan ke halaman **Register**.
+3.  Di halaman **Register**, pengguna dapat mendaftarkan akun baru dengan mengisi form yang tersedia. Setelah berhasil mendaftar, pengguna akan diarahkan ke halaman **Home**.
+4.  Di halaman **Login**, pengguna dapat masuk dengan akun yang sudah terdaftar. Setelah berhasil login, pengguna akan diarahkan ke halaman **Home**.
+5.  Dari halaman **Home**, pengguna dapat mengakses halaman **Profile** dan **Settings**.
+
+### Ketergantungan
+
+Aplikasi ini menggunakan beberapa package dari pub.dev:
+
+*   `flutter`: Framework utama untuk membangun aplikasi.
+*   `get`: Package untuk state management, dependency injection, dan routing.
+*   `cupertino_icons`: Package untuk ikon-ikon iOS.
+
+### Cara Menjalankan
+
+1.  Pastikan Flutter sudah terinstall di komputer Anda.
+2.  Clone repository ini.
+3.  Buka terminal dan masuk ke direktori project.
+4.  Jalankan perintah `flutter pub get` untuk menginstall semua dependency.
+5.  Jalankan perintah `flutter run` untuk menjalankan aplikasi.
